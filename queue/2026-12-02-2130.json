@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-02-2130",
+  "scheduled_at": "2026-12-02T12:30:00+00:00",
+  "topic_key": "laundry",
+  "angle": "비교·묶음형 + 제휴",
+  "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받는 글입니다.\n\n세제 남은 양, 뭐로 알아?\n\n① 탐사 파워워시 액체 세탁세제 14L\n② 버블업 딥 클린 초고농축 캡슐세탁세제 120개입\n\n캡슐은 120개입이라 남은 걸 개수로 셀 수 있고\n액체는 14L 한 통이라 통에 남은 양으로 가늠해.\n다시 살 때를 개수로 정하냐, 통 무게로 정하냐의 차이.\n\n세제는 얼마나 남았을 때 새로 시켜?",
+  "topic_tag": "살림",
+  "affiliate": {
+    "items": [
+      {
+        "product_key": "detergent-tamsa-liquid-14l",
+        "blurb": "액체 세탁세제 14L"
+      },
+      {
+        "product_key": "detergent-bubbleup-capsule-120",
+        "blurb": "초고농축 캡슐 세탁세제 120개입"
+      }
+    ]
+  },
+  "status": "pending"
+}
