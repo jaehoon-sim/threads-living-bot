@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-06-2130",
+  "scheduled_at": "2026-12-06T12:30:00+00:00",
+  "topic_key": "laundry",
+  "angle": "비교·묶음형 + 제휴",
+  "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받는 글입니다.\n\n대용량 세제, 반씩 나눌 때\n\n① 탐사 파워워시 액체 세탁세제 14L\n② 버블업 딥 클린 초고농축 캡슐세탁세제 120개입\n\n캡슐은 120개입이라 60개씩 세어서 가르면 끝이고\n액체는 14L 한 통이라 7L씩 담을 빈 통이 따로 있어야 해.\n개수로 나누냐, 통에 덜어 나누냐의 차이.\n\n대용량 사면 너는 혼자 다 써, 누구랑 나눠?",
+  "topic_tag": "살림",
+  "affiliate": {
+    "items": [
+      {
+        "product_key": "detergent-tamsa-liquid-14l",
+        "blurb": "액체 세탁세제 14L"
+      },
+      {
+        "product_key": "detergent-bubbleup-capsule-120",
+        "blurb": "초고농축 캡슐 세탁세제 120개입"
+      }
+    ]
+  },
+  "status": "pending"
+}
