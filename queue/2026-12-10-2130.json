@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-10-2130",
+  "scheduled_at": "2026-12-10T12:30:00+00:00",
+  "topic_key": "laundry",
+  "angle": "비교·묶음형 + 제휴",
+  "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받는 글입니다.\n\n세제 14L, 생수로 치면 7병\n\n① 탐사 파워워시 액체 세탁세제 14L\n② 버블업 딥 클린 초고농축 캡슐세탁세제 120개입\n\n액체 14L는 2L 생수 7병을 합친 부피고\n캡슐 120개입은 하루 한 알씩 넣어도 120일 치야.\n둘 다 한 번 사면 한동안 안 사도 되는 대신 둘 자리부터 봐야 하는 규격.\n\n세탁기 옆에 세제 둘 자리는 얼마나 남아 있어?",
+  "topic_tag": "살림",
+  "affiliate": {
+    "items": [
+      {
+        "product_key": "detergent-tamsa-liquid-14l",
+        "blurb": "액체 세탁세제 14L"
+      },
+      {
+        "product_key": "detergent-bubbleup-capsule-120",
+        "blurb": "초고농축 캡슐 세탁세제 120개입"
+      }
+    ]
+  },
+  "status": "pending"
+}
