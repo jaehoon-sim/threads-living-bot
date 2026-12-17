@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-18-2130",
+  "scheduled_at": "2026-12-18T12:30:00+00:00",
+  "topic_key": "laundry",
+  "angle": "비교·묶음형 + 제휴",
+  "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받는 글입니다.\n\n세제 넣을 때 손 몇 개 써?\n\n① 탐사 파워워시 액체 세탁세제 14L\n② 버블업 딥 클린 초고농축 캡슐세탁세제 120개입\n\n액체는 14L가 한 통이라 통째로 기울여 따르거나 작은 통에 덜어 두게 되고\n캡슐은 120개 중에 한 알 집어서 넣으면 끝이야.\n통을 드냐, 한 알을 집냐의 차이.\n\n빨랫감 안고 세탁기 앞에 서면 세제는 어느 손으로 넣어?",
+  "topic_tag": "살림",
+  "affiliate": {
+    "items": [
+      {
+        "product_key": "detergent-tamsa-liquid-14l",
+        "blurb": "액체 세탁세제 14L"
+      },
+      {
+        "product_key": "detergent-bubbleup-capsule-120",
+        "blurb": "초고농축 캡슐 세탁세제 120개입"
+      }
+    ]
+  },
+  "status": "pending"
+}
