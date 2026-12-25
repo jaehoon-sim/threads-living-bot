@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-26-2130",
+  "scheduled_at": "2026-12-26T12:30:00+00:00",
+  "topic_key": "laundry",
+  "angle": "비교·묶음형 + 제휴",
+  "text": "[광고] 쿠팡 파트너스 활동으로 수수료를 받는 글입니다.\n\n세제, 두 종류 같이 두기도 해\n\n① 탐사 파워워시 액체 세탁세제 14L\n② 버블업 딥 클린 초고농축 캡슐세탁세제 120개입\n\n하나는 L로 따라 쓰는 통이고\n하나는 개수로 꺼내 쓰는 캡슐이라\n쓰는 방식이 아예 달라.\n그래서 하나만 고르지 않고 둘 다 두고 번갈아 쓰는 쪽도 있더라.\n\n세제 한 종류로만 가, 두 종류 나눠 둬?",
+  "topic_tag": "살림",
+  "affiliate": {
+    "items": [
+      {
+        "product_key": "detergent-tamsa-liquid-14l",
+        "blurb": "액체 세탁세제 14L"
+      },
+      {
+        "product_key": "detergent-bubbleup-capsule-120",
+        "blurb": "초고농축 캡슐 세탁세제 120개입"
+      }
+    ]
+  },
+  "status": "pending"
+}
